@@ -1,0 +1,127 @@
+.project-card {
+  background: var(--secondary-bg);
+  border-radius: 10px;
+  padding: 2rem;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 15px 40px rgba(0, 217, 255, 0.2);
+}
+
+.project-card.featured {
+  border-color: var(--accent-teal);
+  background: linear-gradient(135deg, var(--secondary-bg) 0%, rgba(0, 191, 165, 0.05) 100%);
+}
+
+.featured-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--accent-teal);
+  color: var(--primary-bg);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.project-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-title {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.project-client {
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.project-type {
+  color: var(--accent-teal);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.project-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-features h4 {
+  color: var(--accent-cyan);
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.project-features ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-features li {
+  color: var(--text-secondary);
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.project-features li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent-cyan);
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.tech-tag {
+  background: rgba(0, 217, 255, 0.1);
+  color: var(--accent-cyan);
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-cyan);
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--accent-cyan);
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.project-link:hover {
+  background: rgba(0, 217, 255, 0.1);
+  transform: translateX(5px);
+}

@@ -1,0 +1,47 @@
+.about {
+  background: var(--secondary-bg);
+}
+
+.about-content {
+  max-width: 900px;
+}
+
+.about-text p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.about-text .highlight {
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+
+.about-info {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-item {
+  display: flex;
+  gap: 1rem;
+  color: var(--text-secondary);
+}
+
+.info-label {
+  color: var(--accent-cyan);
+  font-weight: 600;
+  min-width: 100px;
+}
+
+.info-item a {
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.info-item a:hover {
+  color: var(--accent-cyan);
+}

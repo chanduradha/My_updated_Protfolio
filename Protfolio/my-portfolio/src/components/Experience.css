@@ -1,0 +1,173 @@
+.experience {
+  background: var(--secondary-bg);
+}
+
+.experience-content {
+  max-width: 1000px;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: var(--accent-cyan);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -3.5rem;
+  top: 0;
+  width: 15px;
+  height: 15px;
+  background: var(--accent-cyan);
+  border-radius: 50%;
+  border: 3px solid var(--secondary-bg);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.timeline-header h3 {
+  color: var(--accent-cyan);
+  font-size: 1.5rem;
+}
+
+.timeline-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.company-name {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.company-description {
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.experience-highlights {
+  list-style: none;
+  padding-left: 0;
+}
+
+.experience-highlights li {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.experience-highlights li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent-cyan);
+  font-size: 1.2rem;
+}
+
+.experience-highlights strong {
+  color: var(--accent-teal);
+}
+
+.education-section,
+.certifications {
+  margin-top: 4rem;
+}
+
+.subsection-title {
+  color: var(--accent-cyan);
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.education-card {
+  background: var(--primary-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.education-card:hover {
+  border-color: var(--accent-cyan);
+  transform: translateY(-5px);
+}
+
+.education-card h4 {
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.institution {
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+}
+
+.year {
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+}
+
+.cert-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--primary-bg);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  color: var(--text-secondary);
+  border: 1px solid rgba(0, 217, 255, 0.1);
+}
+
+.cert-icon {
+  font-size: 1.5rem;
+}
+
+@media screen and (max-width: 768px) {
+  .timeline {
+    padding-left: 2rem;
+  }
+
+  .timeline-dot {
+    left: -2.5rem;
+  }
+
+  .timeline-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
